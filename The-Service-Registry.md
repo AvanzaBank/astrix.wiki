@@ -9,7 +9,7 @@ You never interact with the service registry directly. Its used by the framework
 ### How a consumer discovers a provider using the service registry
 ![ServiceBeanInstance](images/Astrix-Design-ServiceRegistry.png) 
 
-Its important to note that Astrix does use the service registry to discover "service"-endpoints in the registry. Rather it discovers a binding-mechanism and associated properties.
+Its important to note that Astrix does not use the service registry to discover "service"-endpoints in the registry. Rather it discovers a binding-mechanism and associated properties.
 
 
 The Astrix view of a service:
