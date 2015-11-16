@@ -11,6 +11,6 @@ Each `ServiceComponent` uses the same service-properties, which is the url to th
 
 ServiceComponent  | ServiceUri Format | Example ServiceUri
 :------------------ |:------------|:--------------
-gs            | gs:[spaceUrl]            |  gs-remoting:jini://*/*/my-space?groups=myGroupName
-gs-remoting   | gs-remoting:[spaceUrl]   |  gs-remoting:jini://*/*/my-space?groups=myGroupName
-gs-local-view | gs-local-view:[spaceUrl] |  gs-remoting:jini://*/*/my-space?groups=myGroupName
+gs            | gs:[spaceUrl]            |  `gs-remoting:jini://*/*/my-space?groups=myGroupName`
+gs-remoting   | gs-remoting:[spaceUrl]   |  `gs-remoting:jini://*/*/my-space?groups=myGroupName`
+gs-local-view | gs-local-view:[spaceUrl] |  `gs-remoting:jini://*/*/my-space?groups=myGroupName`
