@@ -14,7 +14,7 @@ Fully working code examples referred to in the documentation are located in the 
 3. [The Service Registry (draft)](The-Service-Registry)
 4. [Configuring Astrix (draft)](Configuring-Astrix)
 5. [Extending Astrix (draft)](Astrix-Plugins)
-6. [Bean Fault Tolerance (draft)](Bean-Fault-Tolerance)
+6. [Bean Fault Tolerance](Bean-Fault-Tolerance)
 7. [GigaSpaces ServiceComponent's (draft)](GigaSpaces-Service-Components)
 
  
