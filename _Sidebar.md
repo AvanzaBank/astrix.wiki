@@ -6,5 +6,5 @@
 * [The Service Registry (draft)](The-Service-Registry)
 * [Configuring Astrix (draft)](Configuring-Astrix)
 * [Extending Astrix (draft)](Astrix-Plugins)
-* [Bean Fault Tolerance (draft)](Bean-Fault-Tolerance)
+* [Bean Fault Tolerance](Bean-Fault-Tolerance)
 * [GigaSpaces ServiceComponent's (draft)](GigaSpaces-Service-Components)
